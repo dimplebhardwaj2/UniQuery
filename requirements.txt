@@ -1,0 +1,12 @@
+langchain==0.3.25
+langchain_community==0.3.23
+langchain_core==0.3.59
+langchain_ollama==0.3.2
+langchain_text_splitters==0.3.8
+ollama==0.4.8
+streamlit==1.45.1
+chromadb==1.0.21
+pypdf==5.5.0
+# Keep Chroma's OpenTelemetry packages on compatible versions.
+opentelemetry-exporter-otlp-proto-grpc==1.32.0
+opentelemetry-sdk==1.32.0

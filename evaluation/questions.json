@@ -1,0 +1,276 @@
+[
+  {
+    "id": "Q01",
+    "question": "How long does the Applied Data Science master's program take?",
+    "reference_answer": "18 months",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "The MSc in Applied Data Science lasts 18 months."
+      }
+    ],
+    "answer_phrases": [
+      "18 months"
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "On what date can I start applying for the 2027 intake?",
+    "reference_answer": "12 January 2027",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "Applications open on 12 January 2027."
+      }
+    ],
+    "answer_phrases": [
+      "12 January 2027"
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "When is the last day to submit my application?",
+    "reference_answer": "30 April 2027",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "The application deadline is 30 April 2027."
+      }
+    ],
+    "answer_phrases": [
+      "30 April 2027"
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "How much does it cost to submit an application?",
+    "reference_answer": "USD 45",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "The application fee is USD 45."
+      }
+    ],
+    "answer_phrases": [
+      "USD 45"
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "What is the minimum GPA for applicants with a bachelor's degree?",
+    "reference_answer": "3.0 out of 4.0",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "Applicants need a bachelor's degree with a minimum GPA of 3.0 out of 4.0."
+      }
+    ],
+    "answer_phrases": [
+      "3.0 out of 4.0"
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "How many academic referees do I need?",
+    "reference_answer": "Two academic references",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "Applicants must submit two academic references."
+      }
+    ],
+    "answer_phrases": [
+      "Two academic references"
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "What is the word limit for the statement of purpose?",
+    "reference_answer": "500 words",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "A statement of purpose may be up to 500 words."
+      }
+    ],
+    "answer_phrases": [
+      "500 words"
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "Are GRE results required?",
+    "reference_answer": "GRE scores are optional.",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "GRE scores are optional."
+      }
+    ],
+    "answer_phrases": [
+      "GRE scores are optional"
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "What percentage of tuition does the Campus Fellows Award cover?",
+    "reference_answer": "25%",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "The Campus Fellows Award covers 25% of tuition."
+      }
+    ],
+    "answer_phrases": [
+      "25%"
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "When is the separate scholarship form due?",
+    "reference_answer": "15 March 2027",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "Applicants must submit a separate scholarship form by 15 March 2027."
+      }
+    ],
+    "answer_phrases": [
+      "15 March 2027"
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "How much is the enrollment deposit?",
+    "reference_answer": "USD 200",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "The enrollment deposit is USD 200."
+      }
+    ],
+    "answer_phrases": [
+      "USD 200"
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "How long after an offer do I have to pay the deposit?",
+    "reference_answer": "14 days",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "Accepted students must pay the deposit within 14 days of receiving an offer."
+      }
+    ],
+    "answer_phrases": [
+      "14 days"
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "When is orientation?",
+    "reference_answer": "24 August 2027",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "Orientation takes place on 24 August 2027."
+      }
+    ],
+    "answer_phrases": [
+      "24 August 2027"
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "What overall IELTS Academic score is required?",
+    "reference_answer": "6.5",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "The minimum IELTS Academic overall score is 6.5."
+      }
+    ],
+    "answer_phrases": [
+      "6.5"
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "Can I take the Applied Data Science MSc part time?",
+    "reference_answer": "Part-time enrollment is unavailable.",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "Part-time enrollment is unavailable for the MSc in Applied Data Science."
+      }
+    ],
+    "answer_phrases": [
+      "Part-time enrollment is unavailable"
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "What is the application deadline and how much is the enrollment deposit?",
+    "reference_answer": "30 April 2027 and USD 200",
+    "support": [
+      {
+        "source": "sample-admissions.pdf",
+        "page": 1,
+        "text": "The application deadline is 30 April 2027."
+      },
+      {
+        "source": "sample-admissions.pdf",
+        "page": 2,
+        "text": "The enrollment deposit is USD 200."
+      }
+    ],
+    "answer_phrases": [
+      "30 April 2027",
+      "USD 200"
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "What is the tuition amount before any scholarship?",
+    "reference_answer": "The guide does not provide this information.",
+    "support": [],
+    "answer_phrases": []
+  },
+  {
+    "id": "Q18",
+    "question": "Does the university provide guaranteed campus housing?",
+    "reference_answer": "The guide does not provide this information.",
+    "support": [],
+    "answer_phrases": []
+  },
+  {
+    "id": "Q19",
+    "question": "What minimum TOEFL score is accepted?",
+    "reference_answer": "The guide does not provide this information.",
+    "support": [],
+    "answer_phrases": []
+  },
+  {
+    "id": "Q20",
+    "question": "What is the visa application deadline?",
+    "reference_answer": "The guide does not provide this information.",
+    "support": [],
+    "answer_phrases": []
+  }
+]
